@@ -1,0 +1,94 @@
+{
+  "badge_left_combo_i6.png": {
+    "source": "image-6.jpg",
+    "box": [
+      2095,
+      1171,
+      2122,
+      1204
+    ],
+    "size": [
+      27,
+      33
+    ],
+    "description": "LMB badge from image-6 gold combo circle (left button highlighted)"
+  },
+  "badge_left_combo_i7.png": {
+    "source": "image-7.png",
+    "box": [
+      496,
+      324,
+      523,
+      357
+    ],
+    "size": [
+      27,
+      33
+    ],
+    "description": "LMB badge from image-7 gold combo circle (left button highlighted)"
+  },
+  "badge_left_hold_i6.png": {
+    "source": "image-6.jpg",
+    "box": [
+      1589,
+      1298,
+      1614,
+      1334
+    ],
+    "size": [
+      25,
+      36
+    ],
+    "description": "LMB badge of image-6 bottom-centre HOLD prompt (left highlighted)"
+  },
+  "badge_right_hint_i6.png": {
+    "source": "image-6.jpg",
+    "box": [
+      2445,
+      777,
+      2464,
+      806
+    ],
+    "size": [
+      19,
+      29
+    ],
+    "description": "RMB badge from image-6 right-hand control legend '化解' (right highlighted)"
+  },
+  "hold_text_i6.png": {
+    "source": "image-6.jpg",
+    "box": [
+      1581,
+      1281,
+      1621,
+      1298
+    ],
+    "size": [
+      40,
+      17
+    ],
+    "description": "HOLD label above bottom-centre LMB badge in image-6"
+  },
+  "arrow_down_double_i6.png": {
+    "source": "image-6.jpg",
+    "box": [
+      2140,
+      1100,
+      2178,
+      1135
+    ],
+    "size": [
+      38,
+      35
+    ],
+    "description": "double downward arrow above image-6 gold combo circle"
+  },
+  "_old_prompt_left_badge_ACTUALLY_RMB.png": {
+    "source": "src/silver_autopilot/assets/prompt_left_badge.png",
+    "size": [
+      26,
+      34
+    ],
+    "description": "shipped template; warm highlight is on the RIGHT button (it is the RMB shield prompt badge from loop1-stuck)"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "name": "silver-city-autopilot role portraits",
+  "version": "0.1.0",
+  "canvas": [
+    96,
+    96
+  ],
+  "mask_radius": 0.9,
+  "badge_wedge": {
+    "angle_deg": [
+      92.0,
+      178.0
+    ],
+    "min_radius": 0.3,
+    "note": "轮盘序号徽章遮挡区，匹配时忽略"
+  },
+  "roles": [
+    {
+      "key": "feisi",
+      "name": "菲斯",
+      "file": "feisi.png",
+      "source": {
+        "kind": "tutorial-selector-big",
+        "frame": "../user-images/tutorial-char2-selector-big.png",
+        "center": [
+          168.5,
+          210.5
+        ],
+        "crop_radius": 76.0
+      },
+      "sha256": "2f0f62d841786c70b55a2d99715318141fe899876b92927b1e410e4895086a9f"
+    },
+    {
+      "key": "moge",
+      "name": "摩戈",
+      "file": "moge.png",
+      "source": {
+        "kind": "tutorial-selector-big",
+        "frame": "../user-images/tutorial-char3-selector-big.png",
+        "center": [
+          440.0,
+          212.0
+        ],
+        "crop_radius": 76.0
+      },
+      "sha256": "e9d64534b521d03754884854a6b8e7b87669a9248854853f413b43d9a6e0e7e8"
+    },
+    {
+      "key": "afu",
+      "name": "阿芙",
+      "file": "afu.png",
+      "source": {
+        "kind": "tutorial-selector-big",
+        "frame": "../user-images/tutorial-char2-selector-big.png",
+        "center": [
+          711.5,
+          211.5
+        ],
+        "crop_radius": 76.0
+      },
+      "sha256": "c518fa2133e95331147b3765681271c27812ef28bceca27cc53dbb8278d04dc6"
+    },
+    {
+      "key": "bianqin",
+      "name": "边沁",
+      "file": "bianqin.png",
+      "source": {
+        "kind": "tutorial-selector-big",
+        "frame": "../user-images/tutorial-char2-selector-big.png",
+        "center": [
+          985.5,
+          212.5
+        ],
+        "crop_radius": 76.0
+      },
+      "sha256": "715f66b769afa40af55b2fdbc8807b9d879102c99de44a5230a263ff8c2e69eb"
+    },
+    {
+      "key": "zhentan",
+      "name": "侦探",
+      "file": "zhentan.png",
+      "source": {
+        "kind": "wheel-screenshot",
+        "center": [
+          267.0,
+          1066.0
+        ],
+        "crop_radius": 29.0
+      },
+      "sha256": "d3a27bc1050544e5a59a84334b8a898469dd1a1aa4205e3383c0991e1ad9462b"
+    },
+    {
+      "key": "xinqiya2",
+      "name": "馨西亚二世",
+      "file": "xinqiya2.png",
+      "source": {
+        "kind": "wheel-screenshot",
+        "center": [
+          171.0,
+          1208.0
+        ],
+        "crop_radius": 24.0
+      },
+      "sha256": "917c90b9df48f8f546d6b6e15c8795cbca198731c54afdcc9a527fcc8a8dab06"
+    }
+  ],
+  "weights": {
+    "color": {
+      "hue": 0.7,
+      "ncc": 0.15,
+      "hog": 0.1,
+      "lab": 0.05
+    },
+    "gray": {
+      "ncc": 0.7,
+      "hog": 0.3
+    }
+  },
+  "thresholds": {
+    "color_accept": 0.65,
+    "color_margin": 0.1,
+    "color_ncc_gate": 0.47,
+    "gray_accept": 0.64,
+    "gray_margin": 0.1,
+    "gray_ncc_gate": 0.3,
+    "gray_sat": 24.0
+  },
+  "enrolled_thresholds": {
+    "color_accept": 0.65,
+    "color_margin": 0.15,
+    "color_ncc_gate": 0.4,
+    "gray_accept": 0.6,
+    "gray_margin": 0.09,
+    "gray_ncc_gate": 0.3,
+    "gray_sat": 24.0
+  },
+  "wheel": {
+    "anchors_2560": [
+      [
+        263,
+        1069
+      ],
+      [
+        158,
+        1214
+      ],
+      [
+        300,
+        1312
+      ],
+      [
+        395,
+        1178
+      ]
+    ],
+    "layout_offsets": [
+      [
+        0,
+        0
+      ],
+      [
+        -105,
+        145
+      ],
+      [
+        37,
+        243
+      ],
+      [
+        132,
+        109
+      ]
+    ],
+    "match_radius_2560": 26.0,
+    "search_xy": 14,
+    "search_r": 6,
+    "note": "教程选择条头像是放大脸部特写，轮盘是更广胸像；模板匹配轮盘只取中心 ~62% 区域 (R≈26@2560x1440)"
+  },
+  "selector": {
+    "centers_2560": [
+      [
+        1424,
+        406
+      ],
+      [
+        1560,
+        406
+      ],
+      [
+        1696,
+        406
+      ],
+      [
+        1832,
+        406
+      ]
+    ],
+    "match_radius_2560": 38.5,
+    "note": "整屏 2560 教程默认几何；其它分辨率用 detect_selector_avatars 自动检测，R=0.82*median(Hough r)"
+  },
+  "provenance": {
+    "note": "模板为教程选择条头像的圆内裁剪；不含 UID、整屏、外环、序号徽章；已做圆形透明 alpha"
+  }
+}

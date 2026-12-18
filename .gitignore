@@ -1,0 +1,33 @@
+# Python environments and caches
+.venv/
+.uv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Local runtime data and logs
+app_data/
+data/
+logs/
+*.log
+
+# Local builds and packages
+dist/
+build/
+release/
+*.zip
+
+# Local environment and certificates
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
